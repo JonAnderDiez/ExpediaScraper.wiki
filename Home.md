@@ -11,7 +11,7 @@ Web scraping del sitio web Expedia.es con fines académicos
 
 ## Descripción de los ficheros
 - Código (carpeta)
-  - ExpediaScraper.py: El main de nuestro programa.
+  - **ExpediaScraper.py**: El main de nuestro programa.
   - chromedriver.exe: Necesario para que funcione el código.
   - from_cities.py: Archivo a modificar cuando queramos modificar los aeropuertos de los que podemos salir.
   - myconstants.py: Se almacenan los tiempos de espera.
